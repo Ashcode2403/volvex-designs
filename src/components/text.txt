@@ -1,0 +1,12 @@
+>npm create vite@5
+
+Need to install the following packages:
+create-vite@5.5.5
+Ok to proceed? (y) y
+√ Project name: ... volvex-designs
+√ Select a framework: » React
+√ Select a variant: » JavaScript
+
+  cd volvex-designs
+  npm install
+  npm run dev
